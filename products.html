@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Ringo Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="home.html" class="brand">
+        <span class="brand-badge">R</span>
+        <div>
+          <div class="brand-name">RINGO STORE</div>
+          <div class="brand-sub">Gold &amp; Sterling Silver</div>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav">
+        <a class="nav-btn" href="home.html">Home</a>
+        <a class="nav-btn active" href="products.html">Products</a>
+        <a class="nav-btn" href="cart.html">Cart</a>
+        <a class="nav-btn" href="about.html">About</a>
+        <a class="nav-btn" href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="menuBtn" class="menu-toggle" type="button">Menu</button>
+        <a class="cart-pill" href="cart.html">
+          <span>Cart</span>
+          <span class="cart-count">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>Jewelry Collection</h1>
+      <p>Filter by category to explore sterling silver bracelets, gold hoop earrings, necklaces, and rings.</p>
+    </div>
+    <div class="category-bar">
+      <input type="radio" name="category" id="cat-all" class="filter-radio" checked />
+      <label for="cat-all" class="cat-btn">All</label>
+      <input type="radio" name="category" id="cat-gold-hoops" class="filter-radio" />
+      <label for="cat-gold-hoops" class="cat-btn">Gold Hoops</label>
+      <input type="radio" name="category" id="cat-silver-bracelets" class="filter-radio" />
+      <label for="cat-silver-bracelets" class="cat-btn">Silver Bracelets</label>
+      <input type="radio" name="category" id="cat-necklaces" class="filter-radio" />
+      <label for="cat-necklaces" class="cat-btn">Necklaces</label>
+      <input type="radio" name="category" id="cat-rings" class="filter-radio" />
+      <label for="cat-rings" class="cat-btn">Rings</label>
+      <div class="cards-grid" style="width: 100%; margin-top: 20px;">
+        <div class="product-card" data-cat="silver-bracelets">
+          <img src="images/pexels-coppertist-wu-313365563-16304591.jpg" alt="925 Silver Cuff Bracelet" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">925 Silver Cuff Bracelet</h3>
+              <span class="product-price">1650EG</span>
+            </div>
+            <p class="product-desc">Carved 925 sterling silver cuff bracelet with detailed metalwork for daily wear.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card" data-cat="silver-bracelets">
+          <img src="images/pexels-cottonbro-6626751.jpg" alt="Milano Silver Link Bracelet" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">Milano Silver Link Bracelet</h3>
+              <span class="product-price">1900EG</span>
+            </div>
+            <p class="product-desc">Bold interlocking silver link chain bracelet with a solid feel on the wrist.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card" data-cat="rings">
+          <img src="images/pexels-eugenia-remark-5767088-15176501.jpg" alt="Oval Gold Coin Signet Ring" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">Oval Gold Coin Signet Ring</h3>
+              <span class="product-price">27500EG</span>
+            </div>
+            <p class="product-desc">Warm gold band ring featuring an engraved medallion center.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card" data-cat="gold-hoops">
+          <img src="images/pexels-kiersten-16038189.jpg" alt="Twisted Gold Huggie Hoops" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">Twisted Gold Huggie Hoops</h3>
+              <span class="product-price">21500EG</span>
+            </div>
+            <p class="product-desc">Sculpted gold huggie hoop earrings with a ridged twist texture.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card" data-cat="gold-hoops">
+          <img src="images/pexels-mlkbnl-12194348.jpg" alt="Classic 18K Gold Hoops" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">Classic 18K Gold Hoops</h3>
+              <span class="product-price">24000EG</span>
+            </div>
+            <p class="product-desc">Smooth high-shine gold hoop earrings crafted for effortless everyday styling.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card" data-cat="necklaces">
+          <img src="images/pexels-wolfart-13660667.jpg" alt="Solstice Gold Chain" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">Solstice Gold Chain</h3>
+              <span class="product-price">31000EG</span>
+            </div>
+            <p class="product-desc">Sleek gold collar chain designed to sit cleanly along the collarbone.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card" data-cat="gold-hoops">
+          <img src="images/pexels-duygukamar-12145309.jpg" alt="Vintage Gold Hoop Earrings" />
+          <div class="product-body">
+            <div class="product-top">
+              <h3 class="product-title">Vintage Gold Hoop Earrings</h3>
+              <span class="product-price">23000EG</span>
+            </div>
+            <p class="product-desc">Classic rounded gold hoop earrings with a warm editorial finish.</p>
+            <a class="btn btn-primary full-width" href="cart.html">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>RINGO STORE</strong> &mdash; <span>NEW-NOZHA ,CAIRO</span></div>
+      <div><span>Phone:</span> <span>+201227022280/01222931333</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | Ringo Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="home.html" class="brand">
+        <span class="brand-badge">R</span>
+        <div>
+          <div class="brand-name">RINGO STORE</div>
+          <div class="brand-sub">Gold &amp; Sterling Silver</div>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav">
+        <a class="nav-btn" href="home.html">Home</a>
+        <a class="nav-btn" href="products.html">Products</a>
+        <a class="nav-btn active" href="cart.html">Cart</a>
+        <a class="nav-btn" href="about.html">About</a>
+        <a class="nav-btn" href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="menuBtn" class="menu-toggle" type="button">Menu</button>
+        <a class="cart-pill" href="cart.html">
+          <span>Cart</span>
+          <span class="cart-count">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>Shopping Bag &amp; Checkout</h1>
+      <p>Review your selected pieces and complete your shipping details.</p>
+    </div>
+    <div class="order-layout">
+      <div class="cart-box">
+        <h2>Selected Items</h2>
+        <div class="cart-item">
+          <div>
+            <strong>925 Silver Cuff Bracelet</strong>
+            <div style="color: var(--muted); font-size: 0.88rem;">1650EG &times; 1</div>
+          </div>
+          <strong>1650EG</strong>
+        </div>
+        <div class="cart-item">
+          <div>
+            <strong>Classic 18K Gold Hoops</strong>
+            <div style="color: var(--muted); font-size: 0.88rem;">24000EG &times; 1</div>
+          </div>
+          <strong>24000EG</strong>
+        </div>
+      </div>
+      <div class="summary-box">
+        <h2>Order Summary</h2>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <strong>405EG</strong>
+        </div>
+        <div class="summary-row">
+          <span>Insured Shipping</span>
+          <strong>15EG</strong>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <strong>420EG</strong>
+        </div>
+        <form action="#order-confirmed" class="checkout-form">
+          <label>
+            <span>Full Name</span>
+            <input type="text" required placeholder="MARK MEDHAT" />
+          </label>
+          <label>
+            <span>Email or Phone</span>
+            <input type="text" required placeholder="KEROLOSRASMY@GMAIL.com" />
+          </label>
+          <label>
+            <span>Shipping Address</span>
+            <input type="text" required placeholder="NEW-NOZHA , CAIRO" />
+          </label>
+          <button type="submit" class="btn btn-primary full-width">Place Order</button>
+        </form>
+        <div id="order-confirmed" class="order-alert">Order confirmed! Your jewelry box is being prepared for insured delivery.</div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>RINGO STORE</strong> &mdash; <span>NEW-NOZHA , CAIRO</span></div>
+      <div><span>Phone:</span> <span>01227022280/01222931333</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

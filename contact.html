@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Ringo Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="home.html" class="brand">
+        <span class="brand-badge">R</span>
+        <div>
+          <div class="brand-name">RINGO STORE</div>
+          <div class="brand-sub">Gold &amp; Sterling Silver</div>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav">
+        <a class="nav-btn" href="home.html">Home</a>
+        <a class="nav-btn" href="products.html">Products</a>
+        <a class="nav-btn" href="cart.html">Cart</a>
+        <a class="nav-btn" href="about.html">About</a>
+        <a class="nav-btn active" href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="menuBtn" class="menu-toggle" type="button">Menu</button>
+        <a class="cart-pill" href="cart.html">
+          <span>Cart</span>
+          <span class="cart-count">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>Contact Us</h1>
+      <p>Questions about sizing, styling, or gift orders? Reach out to our team.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-card">
+        <h2>Boutique Info</h2>
+        <div class="info-item">
+          <strong>Brand:</strong>
+          <span>Ringo Store</span>
+        </div>
+        <div class="info-item">
+          <strong>Phone:</strong>
+          <a href="tel:+201227022280/01222931333">+201227022280/01222931333</a>
+        </div>
+        <div class="info-item">
+          <strong>Address:</strong>
+          <span>NEW-NOZHA ,CAIRO</span>
+        </div>
+        <div class="info-item">
+          <strong>Hours:</strong>
+          <span>Mon &ndash; Sun, 11:00 AM &ndash; 12:00 PM</span>
+        </div>
+      </div>
+      <form action="#message-sent" class="contact-form-card">
+        <h2>Send a Message</h2>
+        <label>
+          <span>Your Name</span>
+          <input type="text" required />
+        </label>
+        <label>
+          <span>Email or Phone</span>
+          <input type="text" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        <div id="message-sent" class="order-alert">Thank you! Your message has been sent to Ringo Store.</div>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>RINGO STORE</strong> &mdash; <span>NEW-NOZHA , CAIRO</span></div>
+      <div><span>Phone:</span> <span>+201227022280/01222931333</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
